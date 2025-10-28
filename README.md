@@ -1,6 +1,6 @@
 # NotesEverywhere – Application de prise de notes avec API et MySQL
 
-![NotesEverywhere](Capture2.png)
+![NotesEverywhere](Capture2.PNG)
 
 ## 📌 Présentation
 
@@ -68,3 +68,4 @@ try {
 }
 ?>
 ```
+
